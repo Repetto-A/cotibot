@@ -15,11 +15,25 @@ A comprehensive quotation system for agricultural machinery with web interface, 
 
 ## 📸 Screenshots
 
-<div align="center">
-  <img src="screenshots/dashboard.png" alt="Panel de Control" width="45%">
-  <img src="screenshots/login.png" alt="Login del panel de Administración" width="45%">
-  <img src="screenshots/telegram-bot.png" alt="Interacción con el Bot de Telegram" width="45%">
-  <img src="screenshots/admin-panel.png" alt="Panel de Administración" width="45%">
+<div align="center" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 0.75rem; margin: 1.5rem 0;">
+  <div style="display: flex; flex-direction: column; align-items: center;">
+    <img src="screenshots/dashboard.png" alt="Panel de Control" style="max-width: 90%; max-height: 200px; width: auto; height: auto; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.08);">
+    <p style="margin: 6px 0 0; font-size: 0.85em; color: #666;">Panel de Control</p>
+  </div>
+  <div style="display: flex; flex-direction: column; align-items: center;">
+    <img src="screenshots/login.png" alt="Login del panel de Administración" style="max-width: 90%; max-height: 200px; width: auto; height: auto; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.08);">
+    <p style="margin: 6px 0 0; font-size: 0.85em; color: #666;">Acceso al Panel</p>
+  </div>
+  <div style="display: flex; flex-direction: column; align-items: center;">
+    <img src="screenshots/admin-panel.png" alt="Panel de Administración" style="max-width: 90%; max-height: 200px; width: auto; height: auto; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.08);">
+    <p style="margin: 6px 0 0; font-size: 0.85em; color: #666;">Panel de Administración</p>
+  </div>
+  <div style="display: flex; flex-direction: column; align-items: center; justify-content: flex-start;">
+    <div style="max-width: 200px; max-height: 200px; overflow: hidden; display: flex; justify-content: center; align-items: flex-start; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.08);">
+      <img src="screenshots/telegram-bot.png" alt="Interacción con el Bot de Telegram" style="max-width: 100%; height: auto; object-fit: contain;">
+    </div>
+    <p style="margin: 6px 0 0; font-size: 0.85em; color: #666;">Bot de Telegram</p>
+  </div>
 </div>
 
 ## 🏗️ Architecture
