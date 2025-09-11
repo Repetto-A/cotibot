@@ -28,10 +28,8 @@ A comprehensive quotation system for agricultural machinery with web interface, 
     <img src="screenshots/admin-panel.png" alt="Panel de Administración" style="max-width: 90%; max-height: 200px; width: auto; height: auto; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.08);">
     <p style="margin: 6px 0 0; font-size: 0.85em; color: #666;">Panel de Administración</p>
   </div>
-  <div style="display: flex; flex-direction: column; align-items: center; justify-content: flex-start;">
-    <div style="max-width: 200px; max-height: 200px; overflow: hidden; display: flex; justify-content: center; align-items: flex-start; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.08);">
-      <img src="screenshots/telegram-bot.png" alt="Interacción con el Bot de Telegram" style="max-width: 100%; height: auto; object-fit: contain;">
-    </div>
+  <div style="display: flex; flex-direction: column; align-items: center;">
+    <img src="screenshots/telegram-bot.png" alt="Interacción con el Bot de Telegram" style="max-width: 100px; max-height: 150px; width: auto; height: auto; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.08);">
     <p style="margin: 6px 0 0; font-size: 0.85em; color: #666;">Bot de Telegram</p>
   </div>
 </div>
@@ -275,12 +273,5 @@ The system includes the following product categories:
 
 This project is licensed under the MIT License.
 
-## 🆘 Support
 
-For support, please contact:
-- Email: info@agromaq.com.ar
-- Telegram: @agromaq_support
-
----
-
-Built with ❤️ for the agricultural community.
+Built with ❤️
