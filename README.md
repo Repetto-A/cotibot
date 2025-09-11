@@ -13,7 +13,7 @@ A comprehensive quotation system for agricultural machinery with web interface, 
 - **Database**: SQLite/PostgreSQL support for data persistence
 - **Search Functionality**: Advanced search across products and categories
 
-## 📸 Capturas de Pantalla
+## 📸 Screenshots
 
 <div align="center">
   <img src="screenshots/dashboard.png" alt="Panel de Control" width="45%">
